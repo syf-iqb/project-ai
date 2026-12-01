@@ -1,7 +1,7 @@
 <?php
 require_once '../koneksi.php';
 require_once '../algoritma.php';
-
+ 
 $list_cpu  = mysqli_query($conn, "SELECT id, nama, tdp FROM cpu ORDER BY nama ASC");
 $list_mobo = mysqli_query($conn, "SELECT id, nama FROM motherboard ORDER BY nama ASC");
 $list_ram  = mysqli_query($conn, "SELECT id, nama, jumlah_keping, kapasitas_gb FROM ram ORDER BY nama ASC");
